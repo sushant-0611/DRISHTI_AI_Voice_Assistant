@@ -257,3 +257,15 @@ account, and do not reflash after provisioning unless you intend to redo the set
 | ESP32 on perfboard with the MAX98357A amp, speaker and wiring | Powered up inside the enclosure |
 | ![Side view](docs/photos/side-usb.jpg) | |
 | Side view with the USB power/flash port | |
+
+---
+
+## 12. Firmware source and license
+
+The firmware images in `firmware/dist/` are built from the open-source
+[XiaoZhi ESP32](https://github.com/78/xiaozhi-esp32) project (v2.6.0, board
+`bread-compact-esp32`, SSD1306 128x64), which is released under the
+[MIT License](https://github.com/78/xiaozhi-esp32/blob/main/LICENSE).
+The XiaoZhi project is the upstream source for the device firmware; this
+repository contains the Drishti Lab Assistant build selection, wiring,
+flashing helpers and handover documentation for it.
