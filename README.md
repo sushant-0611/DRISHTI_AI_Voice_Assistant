@@ -195,6 +195,7 @@ Test in this order; stop at the first failure and use the troubleshooting table.
 | No sound | MAX98357A SD pin to 3.3 V, DIN=GPIO33, BCLK=GPIO14, LRC=GPIO27, speaker on the +/- terminals, VIN on 5 V; raise volume/voice in console |
 | Crackle or amp cuts out | Power supply sag - use 8 ohm speaker or separate 5 V with common GND, shorter wires |
 | Device reboots in a loop | Brownout from amp peaks - better USB supply; check for shorts |
+| OLED stays on "Wi-Fi Config / 192.168.4.1 hotspot" screen after Wi-Fi | Wi-Fi did not connect within 60 s of boot (hotspot off / out of range / 5 GHz only), so the firmware fell back to the provisioning access point and waits there until reset. Press EN/RST or power-cycle without touching BOOT with the 2.4 GHz hotspot on and nearby; or connect to the `Xiaozhi-XXXX` hotspot and re-enter the credentials |
 | Wi-Fi fails | 2.4 GHz only, not a captive-portal/guest network; phone hotspot must be 2.4 GHz ("Maximize Compatibility" on iPhone) |
 | Wi-Fi connects but no 6-digit code | Check internet access and device time; press BOOT once; reboot |
 | Code rejected / expired | Use the code currently on the OLED, not an old photo |
