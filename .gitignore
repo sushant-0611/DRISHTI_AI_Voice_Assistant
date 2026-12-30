@@ -1,0 +1,6 @@
+# secrets & runtime files
+local_assistant/api_key.txt
+*.log
+__pycache__/
+*.wav
+*.mp3
